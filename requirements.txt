@@ -1,0 +1,39 @@
+# Medical Agent Dependencies
+# Core ML and AI libraries
+torch>=2.0.0
+transformers>=4.35.0
+peft>=0.7.0
+trl>=0.7.0
+bitsandbytes>=0.41.0
+datasets>=2.14.0
+evaluate>=0.4.0
+tensorboard>=2.14.0
+
+# Google Cloud and Vertex AI
+google-cloud-aiplatform>=1.38.0
+google-cloud-storage>=2.10.0
+google-auth>=2.23.0
+
+# Image processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Web framework and API
+fastapi>=0.104.0
+uvicorn>=0.24.0
+python-multipart>=0.0.6
+
+# Utilities
+numpy>=1.24.0
+pandas>=2.0.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Hugging Face
+huggingface-hub>=0.19.0
+openai>=1.0.0
+
+# Additional utilities
+tqdm>=4.66.0
+matplotlib>=3.7.0
+seaborn>=0.12.0 
